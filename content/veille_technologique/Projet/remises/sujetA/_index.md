@@ -1,13 +1,12 @@
 +++
-title = "Hiérarchie mémoire"
+title = "Voice-to-Text"
 weight = 1
-[params]
-  author = 'Thomas Piquet'
 +++
 
-> [!info] 
-> Description du projet et de l'equipe.
+![Schéma Voice-to-Text](/images/62b264ced6e2c5184b2ce2d4_The_8_Best_TTS_Voice_Providers.jpg)
+## Parties du cours
 
-## La hiérarchie mémoire dans les microprocesseur généraliste.
-
-Par Thomas Piquet.
+- [Partie 1 - Introduction et Deep Learning](notes-de-cours/partie1)
+- [Partie 2 - Pipeline et Limites](notes-de-cours/partie2)
+- [Exercices pratiques (Laboratoire)](labo)
+- [Veille technologique](veille_techno)
